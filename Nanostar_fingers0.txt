@@ -1,0 +1,1612 @@
+// Whitespace at the end of line (especially change in reactants) causes strange behaviour// Make sure to remove all whitespace!!!
+nanostar 4 arms model
+> Species, species dimension and diffuion constants
+// On membrane
+receptA		2       0
+receptB		2       0
+n10;00;00	2       0
+n01;00;00	2       0
+n11;00;00	2       0
+n00;10;00	2       0
+n10;10;00	2       0
+n01;10;00	2       0
+n11;10;00	2       0
+n00;01;00	2       0
+n10;01;00	2       0
+n01;01;00	2       0
+n11;01;00	2       0
+n00;11;00	2       0
+n10;11;00	2       0
+n01;11;00	2       0
+n11;11;00	2       0
+n00;00;10	2       0
+n10;00;10	2       0
+n01;00;10	2       0
+n11;00;10	2       0
+n00;10;10	2       0
+n10;10;10	2       0
+n01;10;10	2       0
+n11;10;10	2       0
+n00;01;10	2       0
+n10;01;10	2       0
+n01;01;10	2       0
+n11;01;10	2       0
+n00;11;10	2       0
+n10;11;10	2       0
+n01;11;10	2       0
+n11;11;10	2       0
+n00;00;01	2       0
+n10;00;01	2       0
+n01;00;01	2       0
+n11;00;01	2       0
+n00;10;01	2       0
+n10;10;01	2       0
+n01;10;01	2       0
+n11;10;01	2       0
+n00;01;01	2       0
+n10;01;01	2       0
+n01;01;01	2       0
+n11;01;01	2       0
+n00;11;01	2       0
+n10;11;01	2       0
+n01;11;01	2       0
+n11;11;01	2       0
+n00;00;11	2       0
+n10;00;11	2       0
+n01;00;11	2       0
+n11;00;11	2       0
+n00;10;11	2       0
+n10;10;11	2       0
+n01;10;11	2       0
+n11;10;11	2       0
+n00;01;11	2       0
+n10;01;11	2       0
+n01;01;11	2       0
+n11;01;11	2       0
+n00;11;11	2       0
+n10;11;11	2       0
+n01;11;11	2       0
+n11;11;11	2       0
+// In solution
+n00;00;00 	3	0
+receptora_tot	3	0
+receptorb_tot	3	0
+nanostars_tot	3	0
+coverage 	3	0
+> Reactions and rate
+// binding arm with type A
+binding n00;00;00
+n00;00;00 -1 receptA -1 n10;00;00 1 coverage 1
+4e-08
+// binding arm with type B
+binding n00;00;00
+n00;00;00 -1 receptB -1 n01;00;00 1 coverage 1
+4e-08
+// binding arm with type A
+binding n00;00;00
+n00;00;00 -1 receptA -1 n00;10;00 1 coverage 1
+4e-08
+// binding arm with type B
+binding n00;00;00
+n00;00;00 -1 receptB -1 n00;01;00 1 coverage 1
+4e-08
+// binding arm with type A
+binding n00;00;00
+n00;00;00 -1 receptA -1 n00;00;10 1 coverage 1
+4e-08
+// binding arm with type B
+binding n00;00;00
+n00;00;00 -1 receptB -1 n00;00;01 1 coverage 1
+4e-08
+// unbinding arm with type A
+unbinding n10;00;00
+n10;00;00 -1 coverage -1 receptA 1 n00;00;00 1
+1
+// binding arm with type B
+binding n10;00;00
+n10;00;00 -1 receptB -1 n11;00;00 1
+0.005
+// binding arm with type A
+binding n10;00;00
+n10;00;00 -1 receptA -1 n10;10;00 1 coverage 1
+4e-08
+// binding arm with type B
+binding n10;00;00
+n10;00;00 -1 receptB -1 n10;01;00 1 coverage 1
+4e-08
+// binding arm with type A
+binding n10;00;00
+n10;00;00 -1 receptA -1 n10;00;10 1 coverage 1
+4e-08
+// binding arm with type B
+binding n10;00;00
+n10;00;00 -1 receptB -1 n10;00;01 1 coverage 1
+4e-08
+// binding arm with type A
+binding n01;00;00
+n01;00;00 -1 receptA -1 n11;00;00 1
+0.005
+// unbinding arm with type B
+unbinding n01;00;00
+n01;00;00 -1 coverage -1 receptB 1 n00;00;00 1
+1
+// binding arm with type A
+binding n01;00;00
+n01;00;00 -1 receptA -1 n01;10;00 1 coverage 1
+4e-08
+// binding arm with type B
+binding n01;00;00
+n01;00;00 -1 receptB -1 n01;01;00 1 coverage 1
+4e-08
+// binding arm with type A
+binding n01;00;00
+n01;00;00 -1 receptA -1 n01;00;10 1 coverage 1
+4e-08
+// binding arm with type B
+binding n01;00;00
+n01;00;00 -1 receptB -1 n01;00;01 1 coverage 1
+4e-08
+// unbinding arm with type A
+unbinding n11;00;00
+n11;00;00 -1 receptA 1 n01;00;00 1
+2
+// unbinding arm with type B
+unbinding n11;00;00
+n11;00;00 -1 receptB 1 n10;00;00 1
+2
+// binding arm with type A
+binding n11;00;00
+n11;00;00 -1 receptA -1 n11;10;00 1 coverage 1
+4e-08
+// binding arm with type B
+binding n11;00;00
+n11;00;00 -1 receptB -1 n11;01;00 1 coverage 1
+4e-08
+// binding arm with type A
+binding n11;00;00
+n11;00;00 -1 receptA -1 n11;00;10 1 coverage 1
+4e-08
+// binding arm with type B
+binding n11;00;00
+n11;00;00 -1 receptB -1 n11;00;01 1 coverage 1
+4e-08
+// binding arm with type A
+binding n00;10;00
+n00;10;00 -1 receptA -1 n10;10;00 1 coverage 1
+4e-08
+// binding arm with type B
+binding n00;10;00
+n00;10;00 -1 receptB -1 n01;10;00 1 coverage 1
+4e-08
+// unbinding arm with type A
+unbinding n00;10;00
+n00;10;00 -1 coverage -1 receptA 1 n00;00;00 1
+1
+// binding arm with type B
+binding n00;10;00
+n00;10;00 -1 receptB -1 n00;11;00 1
+0.005
+// binding arm with type A
+binding n00;10;00
+n00;10;00 -1 receptA -1 n00;10;10 1 coverage 1
+4e-08
+// binding arm with type B
+binding n00;10;00
+n00;10;00 -1 receptB -1 n00;10;01 1 coverage 1
+4e-08
+// unbinding arm with type A
+unbinding n10;10;00
+n10;10;00 -1 coverage -1 receptA 1 n00;10;00 1
+2
+// binding arm with type B
+binding n10;10;00
+n10;10;00 -1 receptB -1 n11;10;00 1
+0.004
+// unbinding arm with type A
+unbinding n10;10;00
+n10;10;00 -1 coverage -1 receptA 1 n10;00;00 1
+2
+// binding arm with type B
+binding n10;10;00
+n10;10;00 -1 receptB -1 n10;11;00 1
+0.004
+// binding arm with type A
+binding n10;10;00
+n10;10;00 -1 receptA -1 n10;10;10 1 coverage 1
+4e-08
+// binding arm with type B
+binding n10;10;00
+n10;10;00 -1 receptB -1 n10;10;01 1 coverage 1
+4e-08
+// binding arm with type A
+binding n01;10;00
+n01;10;00 -1 receptA -1 n11;10;00 1
+0.004
+// unbinding arm with type B
+unbinding n01;10;00
+n01;10;00 -1 coverage -1 receptB 1 n00;10;00 1
+2
+// unbinding arm with type A
+unbinding n01;10;00
+n01;10;00 -1 coverage -1 receptA 1 n01;00;00 1
+2
+// binding arm with type B
+binding n01;10;00
+n01;10;00 -1 receptB -1 n01;11;00 1
+0.004
+// binding arm with type A
+binding n01;10;00
+n01;10;00 -1 receptA -1 n01;10;10 1 coverage 1
+4e-08
+// binding arm with type B
+binding n01;10;00
+n01;10;00 -1 receptB -1 n01;10;01 1 coverage 1
+4e-08
+// unbinding arm with type A
+unbinding n11;10;00
+n11;10;00 -1 receptA 1 n01;10;00 1
+3
+// unbinding arm with type B
+unbinding n11;10;00
+n11;10;00 -1 receptB 1 n10;10;00 1
+3
+// unbinding arm with type A
+unbinding n11;10;00
+n11;10;00 -1 coverage -1 receptA 1 n11;00;00 1
+3
+// binding arm with type B
+binding n11;10;00
+n11;10;00 -1 receptB -1 n11;11;00 1
+0.003
+// binding arm with type A
+binding n11;10;00
+n11;10;00 -1 receptA -1 n11;10;10 1 coverage 1
+4e-08
+// binding arm with type B
+binding n11;10;00
+n11;10;00 -1 receptB -1 n11;10;01 1 coverage 1
+4e-08
+// binding arm with type A
+binding n00;01;00
+n00;01;00 -1 receptA -1 n10;01;00 1 coverage 1
+4e-08
+// binding arm with type B
+binding n00;01;00
+n00;01;00 -1 receptB -1 n01;01;00 1 coverage 1
+4e-08
+// binding arm with type A
+binding n00;01;00
+n00;01;00 -1 receptA -1 n00;11;00 1
+0.005
+// unbinding arm with type B
+unbinding n00;01;00
+n00;01;00 -1 coverage -1 receptB 1 n00;00;00 1
+1
+// binding arm with type A
+binding n00;01;00
+n00;01;00 -1 receptA -1 n00;01;10 1 coverage 1
+4e-08
+// binding arm with type B
+binding n00;01;00
+n00;01;00 -1 receptB -1 n00;01;01 1 coverage 1
+4e-08
+// unbinding arm with type A
+unbinding n10;01;00
+n10;01;00 -1 coverage -1 receptA 1 n00;01;00 1
+2
+// binding arm with type B
+binding n10;01;00
+n10;01;00 -1 receptB -1 n11;01;00 1
+0.004
+// binding arm with type A
+binding n10;01;00
+n10;01;00 -1 receptA -1 n10;11;00 1
+0.004
+// unbinding arm with type B
+unbinding n10;01;00
+n10;01;00 -1 coverage -1 receptB 1 n10;00;00 1
+2
+// binding arm with type A
+binding n10;01;00
+n10;01;00 -1 receptA -1 n10;01;10 1 coverage 1
+4e-08
+// binding arm with type B
+binding n10;01;00
+n10;01;00 -1 receptB -1 n10;01;01 1 coverage 1
+4e-08
+// binding arm with type A
+binding n01;01;00
+n01;01;00 -1 receptA -1 n11;01;00 1
+0.004
+// unbinding arm with type B
+unbinding n01;01;00
+n01;01;00 -1 coverage -1 receptB 1 n00;01;00 1
+2
+// binding arm with type A
+binding n01;01;00
+n01;01;00 -1 receptA -1 n01;11;00 1
+0.004
+// unbinding arm with type B
+unbinding n01;01;00
+n01;01;00 -1 coverage -1 receptB 1 n01;00;00 1
+2
+// binding arm with type A
+binding n01;01;00
+n01;01;00 -1 receptA -1 n01;01;10 1 coverage 1
+4e-08
+// binding arm with type B
+binding n01;01;00
+n01;01;00 -1 receptB -1 n01;01;01 1 coverage 1
+4e-08
+// unbinding arm with type A
+unbinding n11;01;00
+n11;01;00 -1 receptA 1 n01;01;00 1
+3
+// unbinding arm with type B
+unbinding n11;01;00
+n11;01;00 -1 receptB 1 n10;01;00 1
+3
+// binding arm with type A
+binding n11;01;00
+n11;01;00 -1 receptA -1 n11;11;00 1
+0.003
+// unbinding arm with type B
+unbinding n11;01;00
+n11;01;00 -1 coverage -1 receptB 1 n11;00;00 1
+3
+// binding arm with type A
+binding n11;01;00
+n11;01;00 -1 receptA -1 n11;01;10 1 coverage 1
+4e-08
+// binding arm with type B
+binding n11;01;00
+n11;01;00 -1 receptB -1 n11;01;01 1 coverage 1
+4e-08
+// binding arm with type A
+binding n00;11;00
+n00;11;00 -1 receptA -1 n10;11;00 1 coverage 1
+4e-08
+// binding arm with type B
+binding n00;11;00
+n00;11;00 -1 receptB -1 n01;11;00 1 coverage 1
+4e-08
+// unbinding arm with type A
+unbinding n00;11;00
+n00;11;00 -1 receptA 1 n00;01;00 1
+2
+// unbinding arm with type B
+unbinding n00;11;00
+n00;11;00 -1 receptB 1 n00;10;00 1
+2
+// binding arm with type A
+binding n00;11;00
+n00;11;00 -1 receptA -1 n00;11;10 1 coverage 1
+4e-08
+// binding arm with type B
+binding n00;11;00
+n00;11;00 -1 receptB -1 n00;11;01 1 coverage 1
+4e-08
+// unbinding arm with type A
+unbinding n10;11;00
+n10;11;00 -1 coverage -1 receptA 1 n00;11;00 1
+3
+// binding arm with type B
+binding n10;11;00
+n10;11;00 -1 receptB -1 n11;11;00 1
+0.003
+// unbinding arm with type A
+unbinding n10;11;00
+n10;11;00 -1 receptA 1 n10;01;00 1
+3
+// unbinding arm with type B
+unbinding n10;11;00
+n10;11;00 -1 receptB 1 n10;10;00 1
+3
+// binding arm with type A
+binding n10;11;00
+n10;11;00 -1 receptA -1 n10;11;10 1 coverage 1
+4e-08
+// binding arm with type B
+binding n10;11;00
+n10;11;00 -1 receptB -1 n10;11;01 1 coverage 1
+4e-08
+// binding arm with type A
+binding n01;11;00
+n01;11;00 -1 receptA -1 n11;11;00 1
+0.003
+// unbinding arm with type B
+unbinding n01;11;00
+n01;11;00 -1 coverage -1 receptB 1 n00;11;00 1
+3
+// unbinding arm with type A
+unbinding n01;11;00
+n01;11;00 -1 receptA 1 n01;01;00 1
+3
+// unbinding arm with type B
+unbinding n01;11;00
+n01;11;00 -1 receptB 1 n01;10;00 1
+3
+// binding arm with type A
+binding n01;11;00
+n01;11;00 -1 receptA -1 n01;11;10 1 coverage 1
+4e-08
+// binding arm with type B
+binding n01;11;00
+n01;11;00 -1 receptB -1 n01;11;01 1 coverage 1
+4e-08
+// unbinding arm with type A
+unbinding n11;11;00
+n11;11;00 -1 receptA 1 n01;11;00 1
+4
+// unbinding arm with type B
+unbinding n11;11;00
+n11;11;00 -1 receptB 1 n10;11;00 1
+4
+// unbinding arm with type A
+unbinding n11;11;00
+n11;11;00 -1 receptA 1 n11;01;00 1
+4
+// unbinding arm with type B
+unbinding n11;11;00
+n11;11;00 -1 receptB 1 n11;10;00 1
+4
+// binding arm with type A
+binding n11;11;00
+n11;11;00 -1 receptA -1 n11;11;10 1 coverage 1
+4e-08
+// binding arm with type B
+binding n11;11;00
+n11;11;00 -1 receptB -1 n11;11;01 1 coverage 1
+4e-08
+// binding arm with type A
+binding n00;00;10
+n00;00;10 -1 receptA -1 n10;00;10 1 coverage 1
+4e-08
+// binding arm with type B
+binding n00;00;10
+n00;00;10 -1 receptB -1 n01;00;10 1 coverage 1
+4e-08
+// binding arm with type A
+binding n00;00;10
+n00;00;10 -1 receptA -1 n00;10;10 1 coverage 1
+4e-08
+// binding arm with type B
+binding n00;00;10
+n00;00;10 -1 receptB -1 n00;01;10 1 coverage 1
+4e-08
+// unbinding arm with type A
+unbinding n00;00;10
+n00;00;10 -1 coverage -1 receptA 1 n00;00;00 1
+1
+// binding arm with type B
+binding n00;00;10
+n00;00;10 -1 receptB -1 n00;00;11 1
+0.005
+// unbinding arm with type A
+unbinding n10;00;10
+n10;00;10 -1 coverage -1 receptA 1 n00;00;10 1
+2
+// binding arm with type B
+binding n10;00;10
+n10;00;10 -1 receptB -1 n11;00;10 1
+0.004
+// binding arm with type A
+binding n10;00;10
+n10;00;10 -1 receptA -1 n10;10;10 1 coverage 1
+4e-08
+// binding arm with type B
+binding n10;00;10
+n10;00;10 -1 receptB -1 n10;01;10 1 coverage 1
+4e-08
+// unbinding arm with type A
+unbinding n10;00;10
+n10;00;10 -1 coverage -1 receptA 1 n10;00;00 1
+2
+// binding arm with type B
+binding n10;00;10
+n10;00;10 -1 receptB -1 n10;00;11 1
+0.004
+// binding arm with type A
+binding n01;00;10
+n01;00;10 -1 receptA -1 n11;00;10 1
+0.004
+// unbinding arm with type B
+unbinding n01;00;10
+n01;00;10 -1 coverage -1 receptB 1 n00;00;10 1
+2
+// binding arm with type A
+binding n01;00;10
+n01;00;10 -1 receptA -1 n01;10;10 1 coverage 1
+4e-08
+// binding arm with type B
+binding n01;00;10
+n01;00;10 -1 receptB -1 n01;01;10 1 coverage 1
+4e-08
+// unbinding arm with type A
+unbinding n01;00;10
+n01;00;10 -1 coverage -1 receptA 1 n01;00;00 1
+2
+// binding arm with type B
+binding n01;00;10
+n01;00;10 -1 receptB -1 n01;00;11 1
+0.004
+// unbinding arm with type A
+unbinding n11;00;10
+n11;00;10 -1 receptA 1 n01;00;10 1
+3
+// unbinding arm with type B
+unbinding n11;00;10
+n11;00;10 -1 receptB 1 n10;00;10 1
+3
+// binding arm with type A
+binding n11;00;10
+n11;00;10 -1 receptA -1 n11;10;10 1 coverage 1
+4e-08
+// binding arm with type B
+binding n11;00;10
+n11;00;10 -1 receptB -1 n11;01;10 1 coverage 1
+4e-08
+// unbinding arm with type A
+unbinding n11;00;10
+n11;00;10 -1 coverage -1 receptA 1 n11;00;00 1
+3
+// binding arm with type B
+binding n11;00;10
+n11;00;10 -1 receptB -1 n11;00;11 1
+0.003
+// binding arm with type A
+binding n00;10;10
+n00;10;10 -1 receptA -1 n10;10;10 1 coverage 1
+4e-08
+// binding arm with type B
+binding n00;10;10
+n00;10;10 -1 receptB -1 n01;10;10 1 coverage 1
+4e-08
+// unbinding arm with type A
+unbinding n00;10;10
+n00;10;10 -1 coverage -1 receptA 1 n00;00;10 1
+2
+// binding arm with type B
+binding n00;10;10
+n00;10;10 -1 receptB -1 n00;11;10 1
+0.004
+// unbinding arm with type A
+unbinding n00;10;10
+n00;10;10 -1 coverage -1 receptA 1 n00;10;00 1
+2
+// binding arm with type B
+binding n00;10;10
+n00;10;10 -1 receptB -1 n00;10;11 1
+0.004
+// unbinding arm with type A
+unbinding n10;10;10
+n10;10;10 -1 coverage -1 receptA 1 n00;10;10 1
+3
+// binding arm with type B
+binding n10;10;10
+n10;10;10 -1 receptB -1 n11;10;10 1
+0.003
+// unbinding arm with type A
+unbinding n10;10;10
+n10;10;10 -1 coverage -1 receptA 1 n10;00;10 1
+3
+// binding arm with type B
+binding n10;10;10
+n10;10;10 -1 receptB -1 n10;11;10 1
+0.003
+// unbinding arm with type A
+unbinding n10;10;10
+n10;10;10 -1 coverage -1 receptA 1 n10;10;00 1
+3
+// binding arm with type B
+binding n10;10;10
+n10;10;10 -1 receptB -1 n10;10;11 1
+0.003
+// binding arm with type A
+binding n01;10;10
+n01;10;10 -1 receptA -1 n11;10;10 1
+0.003
+// unbinding arm with type B
+unbinding n01;10;10
+n01;10;10 -1 coverage -1 receptB 1 n00;10;10 1
+3
+// unbinding arm with type A
+unbinding n01;10;10
+n01;10;10 -1 coverage -1 receptA 1 n01;00;10 1
+3
+// binding arm with type B
+binding n01;10;10
+n01;10;10 -1 receptB -1 n01;11;10 1
+0.003
+// unbinding arm with type A
+unbinding n01;10;10
+n01;10;10 -1 coverage -1 receptA 1 n01;10;00 1
+3
+// binding arm with type B
+binding n01;10;10
+n01;10;10 -1 receptB -1 n01;10;11 1
+0.003
+// unbinding arm with type A
+unbinding n11;10;10
+n11;10;10 -1 receptA 1 n01;10;10 1
+4
+// unbinding arm with type B
+unbinding n11;10;10
+n11;10;10 -1 receptB 1 n10;10;10 1
+4
+// unbinding arm with type A
+unbinding n11;10;10
+n11;10;10 -1 coverage -1 receptA 1 n11;00;10 1
+4
+// binding arm with type B
+binding n11;10;10
+n11;10;10 -1 receptB -1 n11;11;10 1
+0.002
+// unbinding arm with type A
+unbinding n11;10;10
+n11;10;10 -1 coverage -1 receptA 1 n11;10;00 1
+4
+// binding arm with type B
+binding n11;10;10
+n11;10;10 -1 receptB -1 n11;10;11 1
+0.002
+// binding arm with type A
+binding n00;01;10
+n00;01;10 -1 receptA -1 n10;01;10 1 coverage 1
+4e-08
+// binding arm with type B
+binding n00;01;10
+n00;01;10 -1 receptB -1 n01;01;10 1 coverage 1
+4e-08
+// binding arm with type A
+binding n00;01;10
+n00;01;10 -1 receptA -1 n00;11;10 1
+0.004
+// unbinding arm with type B
+unbinding n00;01;10
+n00;01;10 -1 coverage -1 receptB 1 n00;00;10 1
+2
+// unbinding arm with type A
+unbinding n00;01;10
+n00;01;10 -1 coverage -1 receptA 1 n00;01;00 1
+2
+// binding arm with type B
+binding n00;01;10
+n00;01;10 -1 receptB -1 n00;01;11 1
+0.004
+// unbinding arm with type A
+unbinding n10;01;10
+n10;01;10 -1 coverage -1 receptA 1 n00;01;10 1
+3
+// binding arm with type B
+binding n10;01;10
+n10;01;10 -1 receptB -1 n11;01;10 1
+0.003
+// binding arm with type A
+binding n10;01;10
+n10;01;10 -1 receptA -1 n10;11;10 1
+0.003
+// unbinding arm with type B
+unbinding n10;01;10
+n10;01;10 -1 coverage -1 receptB 1 n10;00;10 1
+3
+// unbinding arm with type A
+unbinding n10;01;10
+n10;01;10 -1 coverage -1 receptA 1 n10;01;00 1
+3
+// binding arm with type B
+binding n10;01;10
+n10;01;10 -1 receptB -1 n10;01;11 1
+0.003
+// binding arm with type A
+binding n01;01;10
+n01;01;10 -1 receptA -1 n11;01;10 1
+0.003
+// unbinding arm with type B
+unbinding n01;01;10
+n01;01;10 -1 coverage -1 receptB 1 n00;01;10 1
+3
+// binding arm with type A
+binding n01;01;10
+n01;01;10 -1 receptA -1 n01;11;10 1
+0.003
+// unbinding arm with type B
+unbinding n01;01;10
+n01;01;10 -1 coverage -1 receptB 1 n01;00;10 1
+3
+// unbinding arm with type A
+unbinding n01;01;10
+n01;01;10 -1 coverage -1 receptA 1 n01;01;00 1
+3
+// binding arm with type B
+binding n01;01;10
+n01;01;10 -1 receptB -1 n01;01;11 1
+0.003
+// unbinding arm with type A
+unbinding n11;01;10
+n11;01;10 -1 receptA 1 n01;01;10 1
+4
+// unbinding arm with type B
+unbinding n11;01;10
+n11;01;10 -1 receptB 1 n10;01;10 1
+4
+// binding arm with type A
+binding n11;01;10
+n11;01;10 -1 receptA -1 n11;11;10 1
+0.002
+// unbinding arm with type B
+unbinding n11;01;10
+n11;01;10 -1 coverage -1 receptB 1 n11;00;10 1
+4
+// unbinding arm with type A
+unbinding n11;01;10
+n11;01;10 -1 coverage -1 receptA 1 n11;01;00 1
+4
+// binding arm with type B
+binding n11;01;10
+n11;01;10 -1 receptB -1 n11;01;11 1
+0.002
+// binding arm with type A
+binding n00;11;10
+n00;11;10 -1 receptA -1 n10;11;10 1 coverage 1
+4e-08
+// binding arm with type B
+binding n00;11;10
+n00;11;10 -1 receptB -1 n01;11;10 1 coverage 1
+4e-08
+// unbinding arm with type A
+unbinding n00;11;10
+n00;11;10 -1 receptA 1 n00;01;10 1
+3
+// unbinding arm with type B
+unbinding n00;11;10
+n00;11;10 -1 receptB 1 n00;10;10 1
+3
+// unbinding arm with type A
+unbinding n00;11;10
+n00;11;10 -1 coverage -1 receptA 1 n00;11;00 1
+3
+// binding arm with type B
+binding n00;11;10
+n00;11;10 -1 receptB -1 n00;11;11 1
+0.003
+// unbinding arm with type A
+unbinding n10;11;10
+n10;11;10 -1 coverage -1 receptA 1 n00;11;10 1
+4
+// binding arm with type B
+binding n10;11;10
+n10;11;10 -1 receptB -1 n11;11;10 1
+0.002
+// unbinding arm with type A
+unbinding n10;11;10
+n10;11;10 -1 receptA 1 n10;01;10 1
+4
+// unbinding arm with type B
+unbinding n10;11;10
+n10;11;10 -1 receptB 1 n10;10;10 1
+4
+// unbinding arm with type A
+unbinding n10;11;10
+n10;11;10 -1 coverage -1 receptA 1 n10;11;00 1
+4
+// binding arm with type B
+binding n10;11;10
+n10;11;10 -1 receptB -1 n10;11;11 1
+0.002
+// binding arm with type A
+binding n01;11;10
+n01;11;10 -1 receptA -1 n11;11;10 1
+0.002
+// unbinding arm with type B
+unbinding n01;11;10
+n01;11;10 -1 coverage -1 receptB 1 n00;11;10 1
+4
+// unbinding arm with type A
+unbinding n01;11;10
+n01;11;10 -1 receptA 1 n01;01;10 1
+4
+// unbinding arm with type B
+unbinding n01;11;10
+n01;11;10 -1 receptB 1 n01;10;10 1
+4
+// unbinding arm with type A
+unbinding n01;11;10
+n01;11;10 -1 coverage -1 receptA 1 n01;11;00 1
+4
+// binding arm with type B
+binding n01;11;10
+n01;11;10 -1 receptB -1 n01;11;11 1
+0.002
+// unbinding arm with type A
+unbinding n11;11;10
+n11;11;10 -1 receptA 1 n01;11;10 1
+5
+// unbinding arm with type B
+unbinding n11;11;10
+n11;11;10 -1 receptB 1 n10;11;10 1
+5
+// unbinding arm with type A
+unbinding n11;11;10
+n11;11;10 -1 receptA 1 n11;01;10 1
+5
+// unbinding arm with type B
+unbinding n11;11;10
+n11;11;10 -1 receptB 1 n11;10;10 1
+5
+// unbinding arm with type A
+unbinding n11;11;10
+n11;11;10 -1 coverage -1 receptA 1 n11;11;00 1
+5
+// binding arm with type B
+binding n11;11;10
+n11;11;10 -1 receptB -1 n11;11;11 1
+0.001
+// binding arm with type A
+binding n00;00;01
+n00;00;01 -1 receptA -1 n10;00;01 1 coverage 1
+4e-08
+// binding arm with type B
+binding n00;00;01
+n00;00;01 -1 receptB -1 n01;00;01 1 coverage 1
+4e-08
+// binding arm with type A
+binding n00;00;01
+n00;00;01 -1 receptA -1 n00;10;01 1 coverage 1
+4e-08
+// binding arm with type B
+binding n00;00;01
+n00;00;01 -1 receptB -1 n00;01;01 1 coverage 1
+4e-08
+// binding arm with type A
+binding n00;00;01
+n00;00;01 -1 receptA -1 n00;00;11 1
+0.005
+// unbinding arm with type B
+unbinding n00;00;01
+n00;00;01 -1 coverage -1 receptB 1 n00;00;00 1
+1
+// unbinding arm with type A
+unbinding n10;00;01
+n10;00;01 -1 coverage -1 receptA 1 n00;00;01 1
+2
+// binding arm with type B
+binding n10;00;01
+n10;00;01 -1 receptB -1 n11;00;01 1
+0.004
+// binding arm with type A
+binding n10;00;01
+n10;00;01 -1 receptA -1 n10;10;01 1 coverage 1
+4e-08
+// binding arm with type B
+binding n10;00;01
+n10;00;01 -1 receptB -1 n10;01;01 1 coverage 1
+4e-08
+// binding arm with type A
+binding n10;00;01
+n10;00;01 -1 receptA -1 n10;00;11 1
+0.004
+// unbinding arm with type B
+unbinding n10;00;01
+n10;00;01 -1 coverage -1 receptB 1 n10;00;00 1
+2
+// binding arm with type A
+binding n01;00;01
+n01;00;01 -1 receptA -1 n11;00;01 1
+0.004
+// unbinding arm with type B
+unbinding n01;00;01
+n01;00;01 -1 coverage -1 receptB 1 n00;00;01 1
+2
+// binding arm with type A
+binding n01;00;01
+n01;00;01 -1 receptA -1 n01;10;01 1 coverage 1
+4e-08
+// binding arm with type B
+binding n01;00;01
+n01;00;01 -1 receptB -1 n01;01;01 1 coverage 1
+4e-08
+// binding arm with type A
+binding n01;00;01
+n01;00;01 -1 receptA -1 n01;00;11 1
+0.004
+// unbinding arm with type B
+unbinding n01;00;01
+n01;00;01 -1 coverage -1 receptB 1 n01;00;00 1
+2
+// unbinding arm with type A
+unbinding n11;00;01
+n11;00;01 -1 receptA 1 n01;00;01 1
+3
+// unbinding arm with type B
+unbinding n11;00;01
+n11;00;01 -1 receptB 1 n10;00;01 1
+3
+// binding arm with type A
+binding n11;00;01
+n11;00;01 -1 receptA -1 n11;10;01 1 coverage 1
+4e-08
+// binding arm with type B
+binding n11;00;01
+n11;00;01 -1 receptB -1 n11;01;01 1 coverage 1
+4e-08
+// binding arm with type A
+binding n11;00;01
+n11;00;01 -1 receptA -1 n11;00;11 1
+0.003
+// unbinding arm with type B
+unbinding n11;00;01
+n11;00;01 -1 coverage -1 receptB 1 n11;00;00 1
+3
+// binding arm with type A
+binding n00;10;01
+n00;10;01 -1 receptA -1 n10;10;01 1 coverage 1
+4e-08
+// binding arm with type B
+binding n00;10;01
+n00;10;01 -1 receptB -1 n01;10;01 1 coverage 1
+4e-08
+// unbinding arm with type A
+unbinding n00;10;01
+n00;10;01 -1 coverage -1 receptA 1 n00;00;01 1
+2
+// binding arm with type B
+binding n00;10;01
+n00;10;01 -1 receptB -1 n00;11;01 1
+0.004
+// binding arm with type A
+binding n00;10;01
+n00;10;01 -1 receptA -1 n00;10;11 1
+0.004
+// unbinding arm with type B
+unbinding n00;10;01
+n00;10;01 -1 coverage -1 receptB 1 n00;10;00 1
+2
+// unbinding arm with type A
+unbinding n10;10;01
+n10;10;01 -1 coverage -1 receptA 1 n00;10;01 1
+3
+// binding arm with type B
+binding n10;10;01
+n10;10;01 -1 receptB -1 n11;10;01 1
+0.003
+// unbinding arm with type A
+unbinding n10;10;01
+n10;10;01 -1 coverage -1 receptA 1 n10;00;01 1
+3
+// binding arm with type B
+binding n10;10;01
+n10;10;01 -1 receptB -1 n10;11;01 1
+0.003
+// binding arm with type A
+binding n10;10;01
+n10;10;01 -1 receptA -1 n10;10;11 1
+0.003
+// unbinding arm with type B
+unbinding n10;10;01
+n10;10;01 -1 coverage -1 receptB 1 n10;10;00 1
+3
+// binding arm with type A
+binding n01;10;01
+n01;10;01 -1 receptA -1 n11;10;01 1
+0.003
+// unbinding arm with type B
+unbinding n01;10;01
+n01;10;01 -1 coverage -1 receptB 1 n00;10;01 1
+3
+// unbinding arm with type A
+unbinding n01;10;01
+n01;10;01 -1 coverage -1 receptA 1 n01;00;01 1
+3
+// binding arm with type B
+binding n01;10;01
+n01;10;01 -1 receptB -1 n01;11;01 1
+0.003
+// binding arm with type A
+binding n01;10;01
+n01;10;01 -1 receptA -1 n01;10;11 1
+0.003
+// unbinding arm with type B
+unbinding n01;10;01
+n01;10;01 -1 coverage -1 receptB 1 n01;10;00 1
+3
+// unbinding arm with type A
+unbinding n11;10;01
+n11;10;01 -1 receptA 1 n01;10;01 1
+4
+// unbinding arm with type B
+unbinding n11;10;01
+n11;10;01 -1 receptB 1 n10;10;01 1
+4
+// unbinding arm with type A
+unbinding n11;10;01
+n11;10;01 -1 coverage -1 receptA 1 n11;00;01 1
+4
+// binding arm with type B
+binding n11;10;01
+n11;10;01 -1 receptB -1 n11;11;01 1
+0.002
+// binding arm with type A
+binding n11;10;01
+n11;10;01 -1 receptA -1 n11;10;11 1
+0.002
+// unbinding arm with type B
+unbinding n11;10;01
+n11;10;01 -1 coverage -1 receptB 1 n11;10;00 1
+4
+// binding arm with type A
+binding n00;01;01
+n00;01;01 -1 receptA -1 n10;01;01 1 coverage 1
+4e-08
+// binding arm with type B
+binding n00;01;01
+n00;01;01 -1 receptB -1 n01;01;01 1 coverage 1
+4e-08
+// binding arm with type A
+binding n00;01;01
+n00;01;01 -1 receptA -1 n00;11;01 1
+0.004
+// unbinding arm with type B
+unbinding n00;01;01
+n00;01;01 -1 coverage -1 receptB 1 n00;00;01 1
+2
+// binding arm with type A
+binding n00;01;01
+n00;01;01 -1 receptA -1 n00;01;11 1
+0.004
+// unbinding arm with type B
+unbinding n00;01;01
+n00;01;01 -1 coverage -1 receptB 1 n00;01;00 1
+2
+// unbinding arm with type A
+unbinding n10;01;01
+n10;01;01 -1 coverage -1 receptA 1 n00;01;01 1
+3
+// binding arm with type B
+binding n10;01;01
+n10;01;01 -1 receptB -1 n11;01;01 1
+0.003
+// binding arm with type A
+binding n10;01;01
+n10;01;01 -1 receptA -1 n10;11;01 1
+0.003
+// unbinding arm with type B
+unbinding n10;01;01
+n10;01;01 -1 coverage -1 receptB 1 n10;00;01 1
+3
+// binding arm with type A
+binding n10;01;01
+n10;01;01 -1 receptA -1 n10;01;11 1
+0.003
+// unbinding arm with type B
+unbinding n10;01;01
+n10;01;01 -1 coverage -1 receptB 1 n10;01;00 1
+3
+// binding arm with type A
+binding n01;01;01
+n01;01;01 -1 receptA -1 n11;01;01 1
+0.003
+// unbinding arm with type B
+unbinding n01;01;01
+n01;01;01 -1 coverage -1 receptB 1 n00;01;01 1
+3
+// binding arm with type A
+binding n01;01;01
+n01;01;01 -1 receptA -1 n01;11;01 1
+0.003
+// unbinding arm with type B
+unbinding n01;01;01
+n01;01;01 -1 coverage -1 receptB 1 n01;00;01 1
+3
+// binding arm with type A
+binding n01;01;01
+n01;01;01 -1 receptA -1 n01;01;11 1
+0.003
+// unbinding arm with type B
+unbinding n01;01;01
+n01;01;01 -1 coverage -1 receptB 1 n01;01;00 1
+3
+// unbinding arm with type A
+unbinding n11;01;01
+n11;01;01 -1 receptA 1 n01;01;01 1
+4
+// unbinding arm with type B
+unbinding n11;01;01
+n11;01;01 -1 receptB 1 n10;01;01 1
+4
+// binding arm with type A
+binding n11;01;01
+n11;01;01 -1 receptA -1 n11;11;01 1
+0.002
+// unbinding arm with type B
+unbinding n11;01;01
+n11;01;01 -1 coverage -1 receptB 1 n11;00;01 1
+4
+// binding arm with type A
+binding n11;01;01
+n11;01;01 -1 receptA -1 n11;01;11 1
+0.002
+// unbinding arm with type B
+unbinding n11;01;01
+n11;01;01 -1 coverage -1 receptB 1 n11;01;00 1
+4
+// binding arm with type A
+binding n00;11;01
+n00;11;01 -1 receptA -1 n10;11;01 1 coverage 1
+4e-08
+// binding arm with type B
+binding n00;11;01
+n00;11;01 -1 receptB -1 n01;11;01 1 coverage 1
+4e-08
+// unbinding arm with type A
+unbinding n00;11;01
+n00;11;01 -1 receptA 1 n00;01;01 1
+3
+// unbinding arm with type B
+unbinding n00;11;01
+n00;11;01 -1 receptB 1 n00;10;01 1
+3
+// binding arm with type A
+binding n00;11;01
+n00;11;01 -1 receptA -1 n00;11;11 1
+0.003
+// unbinding arm with type B
+unbinding n00;11;01
+n00;11;01 -1 coverage -1 receptB 1 n00;11;00 1
+3
+// unbinding arm with type A
+unbinding n10;11;01
+n10;11;01 -1 coverage -1 receptA 1 n00;11;01 1
+4
+// binding arm with type B
+binding n10;11;01
+n10;11;01 -1 receptB -1 n11;11;01 1
+0.002
+// unbinding arm with type A
+unbinding n10;11;01
+n10;11;01 -1 receptA 1 n10;01;01 1
+4
+// unbinding arm with type B
+unbinding n10;11;01
+n10;11;01 -1 receptB 1 n10;10;01 1
+4
+// binding arm with type A
+binding n10;11;01
+n10;11;01 -1 receptA -1 n10;11;11 1
+0.002
+// unbinding arm with type B
+unbinding n10;11;01
+n10;11;01 -1 coverage -1 receptB 1 n10;11;00 1
+4
+// binding arm with type A
+binding n01;11;01
+n01;11;01 -1 receptA -1 n11;11;01 1
+0.002
+// unbinding arm with type B
+unbinding n01;11;01
+n01;11;01 -1 coverage -1 receptB 1 n00;11;01 1
+4
+// unbinding arm with type A
+unbinding n01;11;01
+n01;11;01 -1 receptA 1 n01;01;01 1
+4
+// unbinding arm with type B
+unbinding n01;11;01
+n01;11;01 -1 receptB 1 n01;10;01 1
+4
+// binding arm with type A
+binding n01;11;01
+n01;11;01 -1 receptA -1 n01;11;11 1
+0.002
+// unbinding arm with type B
+unbinding n01;11;01
+n01;11;01 -1 coverage -1 receptB 1 n01;11;00 1
+4
+// unbinding arm with type A
+unbinding n11;11;01
+n11;11;01 -1 receptA 1 n01;11;01 1
+5
+// unbinding arm with type B
+unbinding n11;11;01
+n11;11;01 -1 receptB 1 n10;11;01 1
+5
+// unbinding arm with type A
+unbinding n11;11;01
+n11;11;01 -1 receptA 1 n11;01;01 1
+5
+// unbinding arm with type B
+unbinding n11;11;01
+n11;11;01 -1 receptB 1 n11;10;01 1
+5
+// binding arm with type A
+binding n11;11;01
+n11;11;01 -1 receptA -1 n11;11;11 1
+0.001
+// unbinding arm with type B
+unbinding n11;11;01
+n11;11;01 -1 coverage -1 receptB 1 n11;11;00 1
+5
+// binding arm with type A
+binding n00;00;11
+n00;00;11 -1 receptA -1 n10;00;11 1 coverage 1
+4e-08
+// binding arm with type B
+binding n00;00;11
+n00;00;11 -1 receptB -1 n01;00;11 1 coverage 1
+4e-08
+// binding arm with type A
+binding n00;00;11
+n00;00;11 -1 receptA -1 n00;10;11 1 coverage 1
+4e-08
+// binding arm with type B
+binding n00;00;11
+n00;00;11 -1 receptB -1 n00;01;11 1 coverage 1
+4e-08
+// unbinding arm with type A
+unbinding n00;00;11
+n00;00;11 -1 receptA 1 n00;00;01 1
+2
+// unbinding arm with type B
+unbinding n00;00;11
+n00;00;11 -1 receptB 1 n00;00;10 1
+2
+// unbinding arm with type A
+unbinding n10;00;11
+n10;00;11 -1 coverage -1 receptA 1 n00;00;11 1
+3
+// binding arm with type B
+binding n10;00;11
+n10;00;11 -1 receptB -1 n11;00;11 1
+0.003
+// binding arm with type A
+binding n10;00;11
+n10;00;11 -1 receptA -1 n10;10;11 1 coverage 1
+4e-08
+// binding arm with type B
+binding n10;00;11
+n10;00;11 -1 receptB -1 n10;01;11 1 coverage 1
+4e-08
+// unbinding arm with type A
+unbinding n10;00;11
+n10;00;11 -1 receptA 1 n10;00;01 1
+3
+// unbinding arm with type B
+unbinding n10;00;11
+n10;00;11 -1 receptB 1 n10;00;10 1
+3
+// binding arm with type A
+binding n01;00;11
+n01;00;11 -1 receptA -1 n11;00;11 1
+0.003
+// unbinding arm with type B
+unbinding n01;00;11
+n01;00;11 -1 coverage -1 receptB 1 n00;00;11 1
+3
+// binding arm with type A
+binding n01;00;11
+n01;00;11 -1 receptA -1 n01;10;11 1 coverage 1
+4e-08
+// binding arm with type B
+binding n01;00;11
+n01;00;11 -1 receptB -1 n01;01;11 1 coverage 1
+4e-08
+// unbinding arm with type A
+unbinding n01;00;11
+n01;00;11 -1 receptA 1 n01;00;01 1
+3
+// unbinding arm with type B
+unbinding n01;00;11
+n01;00;11 -1 receptB 1 n01;00;10 1
+3
+// unbinding arm with type A
+unbinding n11;00;11
+n11;00;11 -1 receptA 1 n01;00;11 1
+4
+// unbinding arm with type B
+unbinding n11;00;11
+n11;00;11 -1 receptB 1 n10;00;11 1
+4
+// binding arm with type A
+binding n11;00;11
+n11;00;11 -1 receptA -1 n11;10;11 1 coverage 1
+4e-08
+// binding arm with type B
+binding n11;00;11
+n11;00;11 -1 receptB -1 n11;01;11 1 coverage 1
+4e-08
+// unbinding arm with type A
+unbinding n11;00;11
+n11;00;11 -1 receptA 1 n11;00;01 1
+4
+// unbinding arm with type B
+unbinding n11;00;11
+n11;00;11 -1 receptB 1 n11;00;10 1
+4
+// binding arm with type A
+binding n00;10;11
+n00;10;11 -1 receptA -1 n10;10;11 1 coverage 1
+4e-08
+// binding arm with type B
+binding n00;10;11
+n00;10;11 -1 receptB -1 n01;10;11 1 coverage 1
+4e-08
+// unbinding arm with type A
+unbinding n00;10;11
+n00;10;11 -1 coverage -1 receptA 1 n00;00;11 1
+3
+// binding arm with type B
+binding n00;10;11
+n00;10;11 -1 receptB -1 n00;11;11 1
+0.003
+// unbinding arm with type A
+unbinding n00;10;11
+n00;10;11 -1 receptA 1 n00;10;01 1
+3
+// unbinding arm with type B
+unbinding n00;10;11
+n00;10;11 -1 receptB 1 n00;10;10 1
+3
+// unbinding arm with type A
+unbinding n10;10;11
+n10;10;11 -1 coverage -1 receptA 1 n00;10;11 1
+4
+// binding arm with type B
+binding n10;10;11
+n10;10;11 -1 receptB -1 n11;10;11 1
+0.002
+// unbinding arm with type A
+unbinding n10;10;11
+n10;10;11 -1 coverage -1 receptA 1 n10;00;11 1
+4
+// binding arm with type B
+binding n10;10;11
+n10;10;11 -1 receptB -1 n10;11;11 1
+0.002
+// unbinding arm with type A
+unbinding n10;10;11
+n10;10;11 -1 receptA 1 n10;10;01 1
+4
+// unbinding arm with type B
+unbinding n10;10;11
+n10;10;11 -1 receptB 1 n10;10;10 1
+4
+// binding arm with type A
+binding n01;10;11
+n01;10;11 -1 receptA -1 n11;10;11 1
+0.002
+// unbinding arm with type B
+unbinding n01;10;11
+n01;10;11 -1 coverage -1 receptB 1 n00;10;11 1
+4
+// unbinding arm with type A
+unbinding n01;10;11
+n01;10;11 -1 coverage -1 receptA 1 n01;00;11 1
+4
+// binding arm with type B
+binding n01;10;11
+n01;10;11 -1 receptB -1 n01;11;11 1
+0.002
+// unbinding arm with type A
+unbinding n01;10;11
+n01;10;11 -1 receptA 1 n01;10;01 1
+4
+// unbinding arm with type B
+unbinding n01;10;11
+n01;10;11 -1 receptB 1 n01;10;10 1
+4
+// unbinding arm with type A
+unbinding n11;10;11
+n11;10;11 -1 receptA 1 n01;10;11 1
+5
+// unbinding arm with type B
+unbinding n11;10;11
+n11;10;11 -1 receptB 1 n10;10;11 1
+5
+// unbinding arm with type A
+unbinding n11;10;11
+n11;10;11 -1 coverage -1 receptA 1 n11;00;11 1
+5
+// binding arm with type B
+binding n11;10;11
+n11;10;11 -1 receptB -1 n11;11;11 1
+0.001
+// unbinding arm with type A
+unbinding n11;10;11
+n11;10;11 -1 receptA 1 n11;10;01 1
+5
+// unbinding arm with type B
+unbinding n11;10;11
+n11;10;11 -1 receptB 1 n11;10;10 1
+5
+// binding arm with type A
+binding n00;01;11
+n00;01;11 -1 receptA -1 n10;01;11 1 coverage 1
+4e-08
+// binding arm with type B
+binding n00;01;11
+n00;01;11 -1 receptB -1 n01;01;11 1 coverage 1
+4e-08
+// binding arm with type A
+binding n00;01;11
+n00;01;11 -1 receptA -1 n00;11;11 1
+0.003
+// unbinding arm with type B
+unbinding n00;01;11
+n00;01;11 -1 coverage -1 receptB 1 n00;00;11 1
+3
+// unbinding arm with type A
+unbinding n00;01;11
+n00;01;11 -1 receptA 1 n00;01;01 1
+3
+// unbinding arm with type B
+unbinding n00;01;11
+n00;01;11 -1 receptB 1 n00;01;10 1
+3
+// unbinding arm with type A
+unbinding n10;01;11
+n10;01;11 -1 coverage -1 receptA 1 n00;01;11 1
+4
+// binding arm with type B
+binding n10;01;11
+n10;01;11 -1 receptB -1 n11;01;11 1
+0.002
+// binding arm with type A
+binding n10;01;11
+n10;01;11 -1 receptA -1 n10;11;11 1
+0.002
+// unbinding arm with type B
+unbinding n10;01;11
+n10;01;11 -1 coverage -1 receptB 1 n10;00;11 1
+4
+// unbinding arm with type A
+unbinding n10;01;11
+n10;01;11 -1 receptA 1 n10;01;01 1
+4
+// unbinding arm with type B
+unbinding n10;01;11
+n10;01;11 -1 receptB 1 n10;01;10 1
+4
+// binding arm with type A
+binding n01;01;11
+n01;01;11 -1 receptA -1 n11;01;11 1
+0.002
+// unbinding arm with type B
+unbinding n01;01;11
+n01;01;11 -1 coverage -1 receptB 1 n00;01;11 1
+4
+// binding arm with type A
+binding n01;01;11
+n01;01;11 -1 receptA -1 n01;11;11 1
+0.002
+// unbinding arm with type B
+unbinding n01;01;11
+n01;01;11 -1 coverage -1 receptB 1 n01;00;11 1
+4
+// unbinding arm with type A
+unbinding n01;01;11
+n01;01;11 -1 receptA 1 n01;01;01 1
+4
+// unbinding arm with type B
+unbinding n01;01;11
+n01;01;11 -1 receptB 1 n01;01;10 1
+4
+// unbinding arm with type A
+unbinding n11;01;11
+n11;01;11 -1 receptA 1 n01;01;11 1
+5
+// unbinding arm with type B
+unbinding n11;01;11
+n11;01;11 -1 receptB 1 n10;01;11 1
+5
+// binding arm with type A
+binding n11;01;11
+n11;01;11 -1 receptA -1 n11;11;11 1
+0.001
+// unbinding arm with type B
+unbinding n11;01;11
+n11;01;11 -1 coverage -1 receptB 1 n11;00;11 1
+5
+// unbinding arm with type A
+unbinding n11;01;11
+n11;01;11 -1 receptA 1 n11;01;01 1
+5
+// unbinding arm with type B
+unbinding n11;01;11
+n11;01;11 -1 receptB 1 n11;01;10 1
+5
+// binding arm with type A
+binding n00;11;11
+n00;11;11 -1 receptA -1 n10;11;11 1 coverage 1
+4e-08
+// binding arm with type B
+binding n00;11;11
+n00;11;11 -1 receptB -1 n01;11;11 1 coverage 1
+4e-08
+// unbinding arm with type A
+unbinding n00;11;11
+n00;11;11 -1 receptA 1 n00;01;11 1
+4
+// unbinding arm with type B
+unbinding n00;11;11
+n00;11;11 -1 receptB 1 n00;10;11 1
+4
+// unbinding arm with type A
+unbinding n00;11;11
+n00;11;11 -1 receptA 1 n00;11;01 1
+4
+// unbinding arm with type B
+unbinding n00;11;11
+n00;11;11 -1 receptB 1 n00;11;10 1
+4
+// unbinding arm with type A
+unbinding n10;11;11
+n10;11;11 -1 coverage -1 receptA 1 n00;11;11 1
+5
+// binding arm with type B
+binding n10;11;11
+n10;11;11 -1 receptB -1 n11;11;11 1
+0.001
+// unbinding arm with type A
+unbinding n10;11;11
+n10;11;11 -1 receptA 1 n10;01;11 1
+5
+// unbinding arm with type B
+unbinding n10;11;11
+n10;11;11 -1 receptB 1 n10;10;11 1
+5
+// unbinding arm with type A
+unbinding n10;11;11
+n10;11;11 -1 receptA 1 n10;11;01 1
+5
+// unbinding arm with type B
+unbinding n10;11;11
+n10;11;11 -1 receptB 1 n10;11;10 1
+5
+// binding arm with type A
+binding n01;11;11
+n01;11;11 -1 receptA -1 n11;11;11 1
+0.001
+// unbinding arm with type B
+unbinding n01;11;11
+n01;11;11 -1 coverage -1 receptB 1 n00;11;11 1
+5
+// unbinding arm with type A
+unbinding n01;11;11
+n01;11;11 -1 receptA 1 n01;01;11 1
+5
+// unbinding arm with type B
+unbinding n01;11;11
+n01;11;11 -1 receptB 1 n01;10;11 1
+5
+// unbinding arm with type A
+unbinding n01;11;11
+n01;11;11 -1 receptA 1 n01;11;01 1
+5
+// unbinding arm with type B
+unbinding n01;11;11
+n01;11;11 -1 receptB 1 n01;11;10 1
+5
+// unbinding arm with type A
+unbinding n11;11;11
+n11;11;11 -1 receptA 1 n01;11;11 1
+6
+// unbinding arm with type B
+unbinding n11;11;11
+n11;11;11 -1 receptB 1 n10;11;11 1
+6
+// unbinding arm with type A
+unbinding n11;11;11
+n11;11;11 -1 receptA 1 n11;01;11 1
+6
+// unbinding arm with type B
+unbinding n11;11;11
+n11;11;11 -1 receptB 1 n11;10;11 1
+6
+// unbinding arm with type A
+unbinding n11;11;11
+n11;11;11 -1 receptA 1 n11;11;01 1
+6
+// unbinding arm with type B
+unbinding n11;11;11
+n11;11;11 -1 receptB 1 n11;11;10 1
+6
